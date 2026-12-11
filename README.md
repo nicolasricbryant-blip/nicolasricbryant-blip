@@ -14,7 +14,6 @@
 ### 🧑‍💻 About Me
 
 - 🌱 I build **websites** and tinker with **IoT** — and I learn best by *shipping real things*
-- 🍫 I run a small boutique web-design studio, **Choc Studio**
 - 🏢 I've designed & built **live websites for real clients** (see below 👇)
 - ⚡ I love connecting **software to the physical world** — like a web app that controls a real LED
 - 🎯 My goal: grow into a confident **full-stack developer**, one project at a time
